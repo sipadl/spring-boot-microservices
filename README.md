@@ -2,6 +2,10 @@
 
 Backend microservices architecture with Spring Boot, Kubernetes, and PostgreSQL.
 
+## Architecture
+
+![Spring Boot Microservices Architecture](docs/spring-boot-architecture.png)
+
 ## Features
 - ✅ RESTful API with clean architecture
 - ✅ JWT Authentication
